@@ -16,5 +16,6 @@ CLASS HbModel
   METHOD Avg()   VIRTUAL
   METHOD OrderBy() VIRTUAL
   METHOD Where() VIRTUAL
+
 ENDCLASS
 ```
