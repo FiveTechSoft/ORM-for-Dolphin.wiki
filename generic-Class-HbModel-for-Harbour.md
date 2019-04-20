@@ -1,5 +1,7 @@
 Inherited Classes from HbModel will manage arrays, DBFs, ADO, MySQL, etc.
 
+This is the basic logic for a genric Data Manager
+
 ```
 CLASS HbModel
 
