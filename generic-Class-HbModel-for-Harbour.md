@@ -1,3 +1,5 @@
+ORM Model abstract class
+***
 Inherited Classes from HbModel will manage arrays, hashes, DBFs, ADO, MySQL, etc.
 
 This is the basic logic for a generic Data Manager
